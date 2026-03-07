@@ -21,7 +21,16 @@ Python 3.8+
 
 Webcam
 
-opencv-python
+MediaPipe 
 
-mediapipe
+cv2
 
+
+
+https://github.com/user-attachments/assets/86e188d9-ca76-49ca-a98a-6e11509f4cc1
+
+
+
+https://github.com/user-attachments/assets/414f55c3-f216-4f14-92cf-6163ead030d3
+
+![Screenshot_20260307-133953_Video Player](https://github.com/user-attachments/assets/8527db8d-a983-4202-bb37-8e104ecf7544)
